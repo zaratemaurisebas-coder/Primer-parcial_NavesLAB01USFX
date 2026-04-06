@@ -1,0 +1,46 @@
+D:\primerpa_parcialsis457\NavesLAB01USFX-master\Intermediate\Build\Win64\UE4Editor\Development\NavesLAB01USFX\Definitions.NavesLAB01USFX.h
+D:\primerpa_parcialsis457\NavesLAB01USFX-master\Source\NavesLAB01USFX\NavesLAB01USFXGameMode.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/GameModeBase.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\Engine/ServerStatReplicator.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\ServerStatReplicator.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\GameModeBase.generated.h
+D:\primerpa_parcialsis457\NavesLAB01USFX-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesLAB01USFX\NavesLAB01USFXGameMode.generated.h
+D:\primerpa_parcialsis457\NavesLAB01USFX-master\Source\NavesLAB01USFX\NavesLAB01USFXPawn.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/Character.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/CharacterMovementReplication.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\CharacterMovementReplication.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/RootMotionSource.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\RootMotionSource.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\Character.generated.h
+D:\primerpa_parcialsis457\NavesLAB01USFX-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesLAB01USFX\NavesLAB01USFXPawn.generated.h
+D:\primerpa_parcialsis457\NavesLAB01USFX-master\Source\NavesLAB01USFX\Enemigo.h
+D:\primerpa_parcialsis457\NavesLAB01USFX-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesLAB01USFX\Enemigo.generated.h
+D:\primerpa_parcialsis457\NavesLAB01USFX-master\Source\NavesLAB01USFX\EnemigoTerrestre.h
+D:\primerpa_parcialsis457\NavesLAB01USFX-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesLAB01USFX\EnemigoTerrestre.generated.h
+D:\primerpa_parcialsis457\NavesLAB01USFX-master\Source\NavesLAB01USFX\EnemigoAcuatico.h
+D:\primerpa_parcialsis457\NavesLAB01USFX-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesLAB01USFX\EnemigoAcuatico.generated.h
+D:\primerpa_parcialsis457\NavesLAB01USFX-master\Source\NavesLAB01USFX\EnemigoAereo.h
+D:\primerpa_parcialsis457\NavesLAB01USFX-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesLAB01USFX\EnemigoAereo.generated.h
+D:\primerpa_parcialsis457\NavesLAB01USFX-master\Source\NavesLAB01USFX\ObjetoEspacial.h
+D:\primerpa_parcialsis457\NavesLAB01USFX-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesLAB01USFX\ObjetoEspacial.generated.h
+D:\primerpa_parcialsis457\NavesLAB01USFX-master\Source\NavesLAB01USFX\Cometa.h
+D:\primerpa_parcialsis457\NavesLAB01USFX-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesLAB01USFX\Cometa.generated.h
+D:\primerpa_parcialsis457\NavesLAB01USFX-master\Source\NavesLAB01USFX\EstacionEspacial.h
+D:\primerpa_parcialsis457\NavesLAB01USFX-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesLAB01USFX\EstacionEspacial.generated.h
+D:\primerpa_parcialsis457\NavesLAB01USFX-master\Source\NavesLAB01USFX\Muro.h
+D:\primerpa_parcialsis457\NavesLAB01USFX-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesLAB01USFX\Muro.generated.h
+D:\primerpa_parcialsis457\NavesLAB01USFX-master\Source\NavesLAB01USFX\MuroMovil.h
+D:\primerpa_parcialsis457\NavesLAB01USFX-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesLAB01USFX\MuroMovil.generated.h
+D:\primerpa_parcialsis457\NavesLAB01USFX-master\Source\NavesLAB01USFX\MuroParpadeante.h
+D:\primerpa_parcialsis457\NavesLAB01USFX-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesLAB01USFX\MuroParpadeante.generated.h
+D:\primerpa_parcialsis457\NavesLAB01USFX-master\Source\NavesLAB01USFX\MuroDivisible.h
+D:\primerpa_parcialsis457\NavesLAB01USFX-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesLAB01USFX\MuroDivisible.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\Kismet/GameplayStatics.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\Kismet/KismetSystemLibrary.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/PropertyAccessUtil.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\KismetSystemLibrary.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\Sound/DialogueTypes.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\DialogueTypes.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\Kismet\GameplayStaticsTypes.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\GameplayStaticsTypes.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\GameplayStatics.generated.h
